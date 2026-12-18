@@ -13,6 +13,8 @@ Statyczna strona (HTML + CSS + JS), bez builda i bez zależności.
 W `index.html` sekcja `#ksiazka`:
 - książka → https://pediatryczka.salescrm.pl/cart/add_product/13860
 - e-book → https://pediatryczka.salescrm.pl/cart/add_product/16813
+- audiobook → https://pediatryczka.salescrm.pl/cart/add_product/27638
+- zestaw książka + audiobook → https://pediatryczka.salescrm.pl/cart/add_product_set/5500
 
 ## Do uzupełnienia
 - link do artykułu Onet.pl (sekcja `#prasa`, teraz prowadzi do onet.pl)
